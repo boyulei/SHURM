@@ -1,0 +1,8 @@
+[
+{
+  "directory": "D:/robomaster/vision/hw4/build",
+  "command": "D:\\opencv\\openlibs\\msys2\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\Lambda.dir\\Lambda.cpp.obj -c D:\\robomaster\\vision\\hw4\\SHURM\\Lambda.cpp",
+  "file": "D:/robomaster/vision/hw4/SHURM/Lambda.cpp",
+  "output": "CMakeFiles/Lambda.dir/Lambda.cpp.obj"
+}
+]
